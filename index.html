@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>activity 2</title>
+</head>
+<body>
+    <h1>javascript</h1>
+    <button onclick="myFunction()">TIME</button>
+    <p id="1"></p>
+    <p id="2"></p>
+    <script>
+       function myFunction(){
+            var greeting;
+            var time = new Date().getHours();
+            if(time<10){
+                greeting= "goodmorning";
+            }
+            else if (time < 20){
+               greeting = "goodafternoon";
+           }
+           else{
+               greeting = "goodevening";
+           }
+        
+        document.getElementById("1").innerHTML="time is:"+time;
+        document.getElementById("2").innerHTML =  greeting;}
+    </script>
+</body>
+</html>
